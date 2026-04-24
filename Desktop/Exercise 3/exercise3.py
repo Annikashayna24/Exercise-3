@@ -6,14 +6,12 @@ try:
         file.write(f"{username} - {age}\n")
 
     print("\nSaved Users:")
+
     with open("users.txt", "r") as file:
         print(file.read())
 
 except ValueError:
-    print("Error: Age must be a number.")
-
-except Exception as e:
-    print("An unexpected error occurred:", e)
+    print("Invalid input! Age must be a number.")
 
 finally:
-    print("System complete.")
+    print("\nSystem complete.")
